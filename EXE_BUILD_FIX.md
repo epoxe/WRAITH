@@ -1,0 +1,3 @@
+# v1.6.0 beta — EXE packaging fix
+
+Run Install.bat, then Build_EXE.bat. The new output is dist/WRAITH.exe, not dist/WRAITH/WRAITH.exe. The build cleans previous output and verifies the embedded Python 3.11 runtime and core assets before reporting success. Python is required to build, not to run the resulting executable. Speech recognition and Piper voice models are separate downloads stored in %LOCALAPPDATA%/EPOXE AI; existing settings and models are preserved. On another PC, copy that folder's model directories or install the models separately. One-file startup extracts libraries to a temporary directory. Windows build and launch have not been tested here. No gameplay source changes.
