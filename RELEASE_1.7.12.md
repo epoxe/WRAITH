@@ -1,0 +1,1 @@
+ChatGPT generates batches of philosophical lines in a background worker, with curated lore facts from https://starcitizen.tools/Lore_timeline. Persistent cache refills below eight lines, up to 24. Existing offline lines are fallback. No request is initiated by a jump. Uses existing plan allowance. Live Windows and account testing pending.

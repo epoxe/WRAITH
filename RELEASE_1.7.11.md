@@ -1,0 +1,2 @@
+# Existential Drift
+Default enabled under Behavior settings. Thirty local philosophical lines, shuffled without repetition until exhausted. Quantum entry schedules a thought 8–18 seconds later; short jumps cancel it. Quiet inactivity schedules a thought after 8–12 minutes. Three-minute minimum interval between thoughts. Suppressed during combat, medical emergencies, startup, warnings, busy speech, microphone activity, and Professional mode. Uses existing TTS, no AI calls. Idle detection uses observed events and interaction, not raw game inputs. Live Windows testing pending.

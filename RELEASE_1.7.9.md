@@ -1,0 +1,2 @@
+# Clean audio cues
+Only a low beep and metallic gong are available as standalone effects. Request acknowledgment uses a beep; successful commands and mission completion use the gong. Idle cues alternate randomly between the two. Legacy combat and fault events use the beep. Speech boundary and critical alert cues are clean low tones, without static. Existing voice processing and TTS performance settings are unchanged.

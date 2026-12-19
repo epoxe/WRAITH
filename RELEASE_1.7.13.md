@@ -1,0 +1,2 @@
+# 1.7.13
+Server performance warnings at most hourly while degraded, including reconnects within a running app. Both terrain descent warning paths share an 18-minute cooldown. High-G commentary threshold capped at 6 G, no random rejection, brief deferred playback, and dark dry lines. Shield readings alone no longer suppress commentary. Existing combat and medical suppression remains. Cooldowns reset on app restart.

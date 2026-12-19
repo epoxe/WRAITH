@@ -1,0 +1,4 @@
+# WRAITH 1.6.1 beta — SDK compliance update
+Supersedes the anonymous-first authentication instructions in older README sections. All RPCs require the game telemetry passphrase. Copy it from game Options > Comms, FOIP, VR & Head Tracking, then paste into Wraith Settings > Game API and save. Rejected credentials are not automatically retried until changed or explicitly reconnected. No automatic profile discovery: the SDK documents copying the passphrase, not a supported profile reader.
+Mission revision zero is handled; stalled streams are cancelled after five seconds without frames and reconnect after a delay. Seat transitions reset flight accounting intervals; last reported player handle is saved in the local flight log. Single-file EXE packaging retained.
+Tests: 216 Python tests including a local Python gRPC mock using the official descriptor, not the official Rust mock. Windows EXE and live game not tested.
